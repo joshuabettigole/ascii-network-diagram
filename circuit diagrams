@@ -1,0 +1,68 @@
+{Circuit Description} (2 nodes)
+
+                                  ┌──────────────┐                 ┌──────────────┐
+{circuit ID} ──── (vlan id) ────▶ │ router, port │ ◀─────────────▶ │ router, port │ ◀───── (vlan id) ───── {circuit ID}
+                                  └──────────────┘                 └──────────────┘
+
+
+
+
+{Circuit Description} (3 nodes)
+
+                                  ┌──────────────┐                           ┌──────────────┐
+{circuit ID} ──── (vlan id) ────▶ │ router, port │ ◀───────────┬───────────▶ │ router, port │ ◀───── (vlan id) ───── {circuit ID}
+                                  └──────────────┘             │             └──────────────┘
+                                                               │
+                                                       ┌──────────────┐
+                                                       │ router, port │
+                                                       └──────────────┘
+                                                               │
+                                                           (vlan id)
+                                                               │
+                                                          {circuit ID}
+
+
+                                                  
+
+{Circuit Description} (4 nodes)
+
+                                  ┌──────────────┐                                                      ┌──────────────┐
+{circuit ID} ──── (vlan id) ────▶ │ router, port │ ◀───────────────┬─────────────────────┬────────────▶ │ router, port │ ◀───── (vlan id) ───── {circuit ID}
+                                  └──────────────┘                 │                     │              └──────────────┘
+                                                                   │                     │
+                                                           ┌──────────────┐       ┌──────────────┐
+                                                           │ router, port │       │ router, port │
+                                                           └──────────────┘       └──────────────┘
+                                                                   │                     │
+                                                               (vlan id)             (vlan id)
+                                                                   │                     │
+                                                              {circuit ID}          {circuit ID}
+
+
+
+{Circuit Description} (5 nodes)
+
+
+                                                                              
+                                                                         {circuit ID}
+                                                                              │
+                                                                          (vlan id)
+                                                                              │
+                                                                       ┌──────────────┐
+                                                                       │ router, port │
+                                                                       └──────────────┘
+                                                                              ▲
+                                                                              │
+                                  ┌──────────────┐                            │                         ┌──────────────┐
+{circuit ID} ──── (vlan id) ────▶ │ router, port │ ◀───────────────┬──────────┴──────────┬────────────▶ │ router, port │ ◀───── (vlan id) ───── {circuit ID}
+                                  └──────────────┘                 │                     │              └──────────────┘
+                                                                   │                     │
+                                                                   ▼                     ▼
+                                                           ┌──────────────┐       ┌──────────────┐
+                                                           │ router, port │       │ router, port │
+                                                           └──────────────┘       └──────────────┘
+                                                                   ▲                     ▲
+                                                                   │                     │
+                                                               (vlan id)             (vlan id)
+                                                                   │                     │
+                                                              {circuit ID}          {circuit ID}
