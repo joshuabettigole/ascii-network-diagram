@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ascii-network-diagram"
-version = "0.1.4"
+version = "0.1.5"
 description = "A package for drawing ASCII network diagrams."
 authors = [
-    { name="Joshua Bettigole", email="devops@ox-y-gen.com" }
+    { name="Joshua Bettigole" }
 ]
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -20,4 +20,6 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yourusername/network-ascii"
+Homepage = "https://github.com/joshuabettigole/ascii-network-diagram"
+Repository = "https://github.com/joshuabettigole/ascii-network-diagram"
+Issues = "https://github.com/joshuabettigole/ascii-network-diagram/issues"
