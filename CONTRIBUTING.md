@@ -11,7 +11,7 @@ Thank you for your interest in contributing to **ascii-network-diagram**! Your h
 - Click the "Fork" button at the top right of the [GitHub repo](https://github.com/joshuabettigole/ascii-network-diagram).
 - Clone your fork to your local machine:
   ```sh
-  git clone https://github.com/yourusername/ascii-network-diagram.git
+  git clone https://github.com/joshuabettigole/ascii-network-diagram.git
   cd ascii-network-diagram
   ```
 

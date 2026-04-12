@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ascii-network-diagram"
-version = "0.1.7"
+version = "0.1.8"
 description = "A package for drawing ASCII network diagrams."
 authors = [
     { name="Joshua Bettigole" }
@@ -23,3 +23,4 @@ dependencies = []
 Homepage = "https://github.com/joshuabettigole/ascii-network-diagram"
 Repository = "https://github.com/joshuabettigole/ascii-network-diagram"
 Issues = "https://github.com/joshuabettigole/ascii-network-diagram/issues"
+Documentation = "https://github.com/joshuabettigole/ascii-network-diagram/wiki"

@@ -175,7 +175,7 @@ star_diagram(nodes, title="5 Node Star Diagram")
 
 ## Contributing
 
-See the [CONTRIBUTING](https://github.com/joshuabettigole/ascii-network-diagram/blob/main/CONTRIBUTING) guide for how to contribute new features, report bugs, or suggest improvements.
+See the [CONTRIBUTING](https://github.com/joshuabettigole/ascii-network-diagram/blob/main/CONTRIBUTING.md) guide for how to contribute new features, report bugs, or suggest improvements.
 
 ---
 
