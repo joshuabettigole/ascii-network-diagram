@@ -5,17 +5,17 @@ ascii-network-diagram is a Python package for generating visually appealing ASCI
 **Key Features:**
 
 - Draws star network diagrams with 2 to 12 nodes.
-- Each node can have a label, VLAN (optional), and connection/circuit ID (optional).
+- Each node can have a label (required), VLAN (optional), and connection/circuit ID (optional).
 - VLAN and title are not required; the diagram will render without them.
 - Automatically adjusts box sizes and layout for your node labels.
 - Attempts to center the diagram in the terminal
 - Output is pure ASCII/Unicode, suitable for terminals, documentation, and code comments.
 - No external dependencies beyond Python standard library.
-- Outputs nodes in list-order from left-center in a counter-clockwise pattern
+- Draws nodes in list-order from left-center in a counter-clockwise pattern
 
 **Limitations:**
 
-- There is no overflow handling. If the diagram is too wide for your screen, it prints a warning:
+- There is no overflow handling. If the diagram is too wide for your terminal, it prints a warning:
   - `[Warning] Diagram width exceeds terminal width. Consider shortening labels or reducing the number of nodes.`
 
 **Usage Example:**
