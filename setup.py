@@ -5,7 +5,7 @@ import os
 
 setup(
     name="ascii-network-diagram",
-    version="0.1.1",
+    version="0.1.2",
     description="A package for generating network diagrams in ASCII art.",
     author="Joshua Bettigole",
     author_email="your.email@example.com",
