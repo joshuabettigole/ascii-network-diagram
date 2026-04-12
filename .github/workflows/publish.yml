@@ -3,7 +3,7 @@ name: Test, Build, and Publish
 on:
   push:
     branches:
-      - '**'  # All branches
+      - '**' # All branches
   pull_request:
     branches:
       - main
@@ -35,7 +35,7 @@ jobs:
         if: github.ref != 'refs/heads/main'
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
-          repository-url: https://test.pypi.org/legacy/
+          repository-url: https://test.pypi.org/project/ascii-network-diagram/
           password: ${{ secrets.TEST_PYPI_API_TOKEN }}
 
       - name: Publish to PyPI
