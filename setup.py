@@ -5,10 +5,9 @@ import os
 
 setup(
     name="ascii-network-diagram",
-    version="0.1.5",
+    version="0.1.6",
     description="A package for generating network diagrams in ASCII art.",
     author="Joshua Bettigole",
-    author_email="your.email@example.com",
     package_dir={"": "src"},
     packages=["ascii_network_diagram"],
     install_requires=[],
