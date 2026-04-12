@@ -21,7 +21,7 @@ ascii-network-diagram is a Python package for generating visually appealing ASCI
 **Usage Example:**
 
 ```
-from network_ascii import star_diagram
+from ascii_network_diagram import star_diagram
 
 nodes = [
     {"label": "node1.core, eth0", "vlan": 100, "connection": "CIR-100"},
@@ -56,7 +56,7 @@ pip install ascii-network-diagram
 ## Usage
 
 ```
-from network_ascii import star_diagram
+from ascii_network_diagram import star_diagram
 
 nodes = [
     {"label": "node1.core, eth0", "vlan": 100, "connection": "CIR-100"},

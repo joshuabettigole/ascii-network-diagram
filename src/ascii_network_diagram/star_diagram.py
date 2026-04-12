@@ -1,6 +1,6 @@
 
 """
-network_ascii.star_diagram
+ascii_network_diagram.star_diagram
 
 A simple Python module to generate ASCII star network diagrams for the terminal.
 """
@@ -429,5 +429,5 @@ def star_diagram(nodes: list[dict], title: str | None = None) -> None:
       print(f"{' ' * prepad}└{'─' * (graph_width + 2 * outer_pad)}┘")
 
     else:
-      print(f"{colorize('Not implemented: Only 2-12 nodes supported in this style', RED)}")
+      raise ValueError("Not implemented: Only 2-12 nodes supported in this style")
     

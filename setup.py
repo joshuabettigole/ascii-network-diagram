@@ -1,4 +1,7 @@
+
 from setuptools import setup, find_packages
+
+import os
 
 setup(
     name="ascii-network-diagram",
@@ -6,7 +9,8 @@ setup(
     description="A package for generating network diagrams in ASCII art.",
     author="Joshua Bettigole",
     author_email="your.email@example.com",
-    packages=find_packages(),
+    package_dir={"": "src"},
+    packages=["ascii_network_diagram"],
     install_requires=[],
     python_requires=">=3.7",
     url="https://github.com/yourusername/ascii-network-diagram",
